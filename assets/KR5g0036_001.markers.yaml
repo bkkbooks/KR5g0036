@@ -268,6 +268,7 @@ markers:
   - {type: line-break, offset: 672, content: '', id: KR5g0036_HFL_001-003a09}
   - {type: indent, offset: 672, content: 　, id: KR5g0036_krp_001-bkkind31}
   - {type: punctuation, offset: 673, content: (, id: KR5g0036_krp_001-bkkpn1}
+  - {type: voice, offset: 673, length: 56, name: note, id: n1}
   - {type: substitution, offset: 683, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: punctuation, offset: 688, content: /, id: KR5g0036_krp_001-bkkpn2}
   - {type: substitution, offset: 695, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
@@ -654,6 +655,7 @@ markers:
   - {type: line-break, offset: 1558, content: '', id: KR5g0036_HFL_001-006b05}
   - {type: indent, offset: 1558, content: 　, id: KR5g0036_krp_001-bkkind91}
   - {type: punctuation, offset: 1562, content: (, id: KR5g0036_krp_001-bkkpn7}
+  - {type: voice, offset: 1562, length: 44, name: note, id: n2}
   - {type: substitution, offset: 1571, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20773}}
   - {type: punctuation, offset: 1574, content: /, id: KR5g0036_krp_001-bkkpn8}
   - {type: substitution, offset: 1581, original: 郷, replacement: 鄉, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19672}}
@@ -906,4 +908,4 @@ markers:
 
       ', id: KR5g0036_krp_001-bkkkrnewl175}
   back: []
-hash: sha256:129d27142aa86920dc77dcaf1162b200eda6141db849523d0bc43c1147de2331
+hash: sha256:4a6a344f5651562bf998badc8bcedcfa2b587afb0e835156bbb73276040a8fa0
